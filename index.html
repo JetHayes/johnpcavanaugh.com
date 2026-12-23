@@ -1,49 +1,31 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>John Cavanaugh</title>
-  <meta name="description" content="John P. Cavanaugh is a founder, privacy technologist, and PhD candidate at the University of Cincinnati's AI BIO Lab. After founding Plunk Student Community and the Plunk Foundation, he now builds privacy-by-design AI systems and advises organizations on responsible AI and ethical leadership." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>John P. Cavanaugh | Speaker on AI, privacy and trust</title>
+  <meta name="description" content="Book John P. Cavanaugh for a keynote, presentation or panel on AI, privacy and trust. He turned down $13.8 million rather than sell user data." />
   <link rel="canonical" href="https://johnpcavanaugh.com/" />
-
-  <!-- Security Headers -->
-  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' i.ytimg.com https://johnpcavanaugh.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; connect-src 'self' https://cloud.umami.is https://gateway.umami.is;" />
-
-  <!-- Favicon -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cloud.umami.is; connect-src 'self' https://forms.johnpcavanaugh.com https://cloud.umami.is https://gateway.umami.is;" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="alternate icon" href="favicon.ico" />
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="css/base.css" />
-
-  <!-- Umami Analytics — cookieless, privacy-first. Replace data-website-id with yours from cloud.umami.is -->
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="149889af-f9c3-4bf7-92f7-9495e162f4c6"></script>
-
-  <!-- Open Graph -->
+  <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/site.css" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://johnpcavanaugh.com/" />
-  <meta property="og:title" content="John Cavanaugh — Founder, Privacy Technologist, PhD Candidate in AI" />
-  <meta property="og:description" content="Built a $252M company. Turned down $14M rather than sell user data. Now building privacy-by-design AI systems and advising organizations on responsible AI." />
-  <meta property="og:image" content="https://johnpcavanaugh.com/john-speaking.jpg" />
+  <meta property="og:title" content="John P. Cavanaugh | Speaker on AI, privacy and trust" />
+  <meta property="og:description" content="Book John P. Cavanaugh for a keynote, presentation or panel on AI, privacy and trust. He turned down $13.8 million rather than sell user data." />
+  <meta property="og:image" content="https://johnpcavanaugh.com/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-
-  <!-- Twitter/X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="John Cavanaugh — Founder, Privacy Technologist, PhD Candidate in AI" />
-  <meta name="twitter:description" content="Built a $252M company. Turned down $14M rather than sell user data. Now building privacy-by-design AI systems and advising organizations on responsible AI." />
-  <meta name="twitter:image" content="https://johnpcavanaugh.com/john-speaking.jpg" />
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "John Cavanaugh",
     "url": "https://johnpcavanaugh.com",
-    "jobTitle": "Founder | Privacy Technologist | PhD Candidate in AI",
+    "jobTitle": "Keynote speaker, privacy technologist and PhD candidate",
     "affiliation": [
       { "@type": "Organization", "name": "University of Cincinnati AI BIO Lab" },
       { "@type": "Organization", "name": "Builds and Builders" },
@@ -71,344 +53,138 @@
   }
   </script>
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="index.html">John P. Cavanaugh</a>
+  <nav aria-label="Main">
+    <a href="#talks">Topics</a>
+    <a href="#watch">Watch</a>
+    <a href="about.html">About</a>
+    <a href="book.html">Book John</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="say">
+      <h1 id="question"><span>H<i class="gap">a</i>s AI</span> <span>k<i class="gap">i</i>ll<i class="gap">e</i>d</span> <span>pr<i class="gap">i</i>v<i class="gap">a</i>cy?</span></h1>
+      <p class="lead">I’m John Cavanaugh. I speak to conferences, companies and universities about AI, privacy and trust.</p>
+      <div class="acts">
+        <a class="btn" href="book.html" data-umami-event="book-click">Book me to speak</a>
+        <a class="btn line" href="#talks">See what I speak on</a>
+      </div>
+      <p class="aside">Five of those letters are blurred, and you read it anyway. AI fills in what people leave out the same way. <button type="button" id="letters">Clear the blur</button></p>
+    </div>
+    <figure><img src="john-cavanaugh-hero.jpg" width="926" height="1150" alt="John Cavanaugh speaking into a microphone while moderating a panel" /><figcaption><b>John P. Cavanaugh</b>Privacy technologist and PhD candidate, University of Cincinnati AI BIO Lab</figcaption></figure>
+  </section>
+  <nav class="menu" aria-label="Topics">
+    <a href="#privacy">Has AI killed privacy?</a>
+    <a href="#brakes">The innovation is the brakes</a>
+    <a href="#harms">Global AI harms</a>
+    <a href="#custom">Something else?</a>
+  </nav>
 
-<!-- ── STICKY NAV ── -->
-<nav class="site-nav" role="navigation" aria-label="Main navigation">
-  <div class="nav-inner">
-    <a class="nav-logo" href="index.html">John <span>P.</span> Cavanaugh</a>
-    <ul class="nav-links">
-      <li><a href="speaking.html">Speaking</a></li>
-      <li><a href="#featured">Featured</a></li>
-      <li><a href="#advisory">Advisory</a></li>
-      <li><a href="#press">Press</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#connect">Connect</a></li>
-      <li>
-        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode">
-          <span id="theme-label">☀ light</span>
-        </button>
+  <section class="band talks" id="talks">
+    <h2>Pick a topic, or bring me yours.</h2>
+    <ul class="cards">
+      <li id="privacy" class="lead">
+        <h3>Has AI killed privacy?</h3>
+        <p>AI can work out things about you that you never told anyone. Here’s what people and organizations can still do about it.</p>
+        <p class="for">Good for conferences and general audiences.</p>
+        <a class="btn" href="book.html?talk=privacy" data-umami-event="talk-click" data-umami-event-talk="privacy">Book this talk<span class="vh">: Has AI killed privacy?</span></a>
+      </li>
+      <li id="brakes" class="lead">
+        <h3>The innovation is the brakes</h3>
+        <p>Nobody would drive at seventy without brakes. Safety and explainability are what let AI go fast in systems people have to trust.</p>
+        <p class="for">Good for technical and enterprise teams.</p>
+        <a class="btn" href="book.html?talk=brakes" data-umami-event="talk-click" data-umami-event-talk="brakes">Book this talk<span class="vh">: The innovation is the brakes</span></a>
+      </li>
+      <li id="harms" class="lead">
+        <h3>Global AI harms</h3>
+        <p>The people hurt by AI are often a long way from the people who built it. This talk looks at who gets harmed and what helps.</p>
+        <p class="for">Good for policy, nonprofit and international audiences.</p>
+        <a class="btn" href="book.html?talk=harms" data-umami-event="talk-click" data-umami-event-talk="harms">Book this talk<span class="vh">: Global AI harms</span></a>
+      </li>
+      <li id="question" class="more">
+        <h3>The $13.8 million question</h3>
+        <p>I turned down a buyout that came with our users’ data attached. How do you build an organization where nobody has to make that call?</p>
+        <p class="for">Good for founders and boards.</p>
+        <a class="btn" href="book.html?talk=question" data-umami-event="talk-click" data-umami-event-talk="question">Book this talk<span class="vh">: The $13.8 million question</span></a>
+      </li>
+      <li id="lifecycle" class="more">
+        <h3>The surveillance capital lifecycle</h3>
+        <p>A 900,000 square foot data center got approved in a ten-minute meeting. Who profits, and who got a say?</p>
+        <p class="for">Good for policy and executive audiences.</p>
+        <a class="btn" href="book.html?talk=lifecycle" data-umami-event="talk-click" data-umami-event-talk="lifecycle">Book this talk<span class="vh">: The surveillance capital lifecycle</span></a>
+      </li>
+      <li id="custom" class="more own">
+        <h3>Something else?</h3>
+        <p>I also speak on AI governance, explainable AI, online safety, and privacy for nonprofits and startups. Tell me what your audience is stuck on, and I’ll tell you if I’m the right person.</p>
+        <a class="btn" href="book.html?talk=custom" data-umami-event="talk-click" data-umami-event-talk="custom">Suggest a topic</a>
       </li>
     </ul>
-    <div class="nav-right">
-      <button class="nav-hamburger" onclick="toggleDrawer()" aria-label="Open menu" aria-expanded="false" id="hamburger">☰</button>
-    </div>
-  </div>
-</nav>
+    <dl class="terms">
+      <div><dt>Format</dt><dd>Keynote, presentation or panel.</dd></div>
+      <div><dt>Fee</dt><dd>It depends on the event. Include your speaker budget range when you write, and we’ll work out the details from there.</dd></div>
+      <div><dt>Travel</dt><dd>Included in Greater Cincinnati. Anywhere else, travel and lodging are billed at cost.</dd></div>
+    </dl>
+  </section>
 
-<!-- Mobile drawer -->
-<div class="nav-drawer" id="nav-drawer" role="menu">
-  <a href="speaking.html">Speaking</a>
-  <a href="#featured" onclick="closeDrawer()">Featured</a>
-  <a href="#advisory" onclick="closeDrawer()">Advisory</a>
-  <a href="#press" onclick="closeDrawer()">Press</a>
-  <a href="#experience" onclick="closeDrawer()">Experience</a>
-  <a href="#connect" onclick="closeDrawer()">Connect</a>
-</div>
-
-<canvas id="grain-overlay"></canvas>
-
-<div class="wrap" id="top">
-
-  <header>
-    <h1>John <em>P.</em><br>Cavanaugh</h1>
-
-    <div class="header-grid">
-      <div>
-        <p class="bio">
-          John P. Cavanaugh is a founder, privacy technologist, and PhD candidate
-          at the University of Cincinnati's AI BIO Lab, where he builds
-          privacy-by-design AI systems rooted in explainability and human accountability.
-          After nine years co-founding and leading Plunk Student Community,
-          he spent five years as Executive Director of the Plunk Foundation,
-          serving 30 million children, women, and veterans through consent-first
-          digital safety technology. Today he serves on boards across nonprofit,
-          civic, and technology sectors and advises organizations on responsible AI,
-          privacy strategy, and ethical leadership.
-        </p>
-      </div>
-      <div class="header-photo">
-        <img
-          src="john-speaking.jpg"
-          alt="John Cavanaugh moderating a panel on AI and privacy"
-        />
-      </div>
-    </div>
-
-    <div class="header-cta">
-      <a href="speaking.html" class="btn-primary">Book me to speak — $500 →</a>
-      <a href="https://linkedin.com/in/privacy-evangelist" target="_blank" rel="noopener" class="btn-secondary">LinkedIn</a>
-    </div>
-  </header>
-
-  <section id="featured">
-    <p class="section-label">Featured</p>
-    <div class="pod-pair">
-      <div class="pod-card">
-        <div class="pod-thumb">
-          <a href="https://youtu.be/FfDfTQ9K-Eo" target="_blank" rel="noopener">
-            <img src="https://i.ytimg.com/vi/FfDfTQ9K-Eo/hqdefault.jpg" alt="Why We Walked Away From $14 Million to Protect User Data" onerror="this.style.display='none'" />
-            <div class="pod-play"><span>▶</span></div>
-          </a>
-        </div>
-        <div class="pod-info">
-          <div class="pod-eyebrow">Cincinnati Podcast Studio</div>
-          <div class="pod-title">Why We Walked Away From $14 Million to Protect User Data</div>
-          <div class="pod-desc">With Brian Erickson. Every investor wanted the same thing. John said no.</div>
-        </div>
-      </div>
-      <div class="pod-card">
-        <div class="pod-thumb">
-          <a href="https://www.youtube.com/watch?v=UWAaFwwGhWg&t=342s" target="_blank" rel="noopener">
-            <img src="https://i.ytimg.com/vi/UWAaFwwGhWg/hqdefault.jpg" alt="The Data Diva Talks Privacy E199 — John Cavanaugh" onerror="this.style.display='none'" />
-            <div class="pod-play"><span>▶</span></div>
-          </a>
-        </div>
-        <div class="pod-info">
-          <div class="pod-eyebrow">The Data Diva — Episode 199</div>
-          <div class="pod-title">Grassroots Privacy, Explainable AI &amp; the Student Data Crisis</div>
-          <div class="pod-desc">With Debbie Reynolds. Why vulnerable populations pay the highest price when AI goes wrong.</div>
-        </div>
-      </div>
+  <section class="band story" id="story">
+    <h2>I said no to $13.8 million.</h2>
+    <div>
+      <p>I was 19 when I helped start Plunk Student Community, and 10,000 students joined in the first month. Years later a buyer offered us $13.8 million and asked for the students’ data to be sold along with it. I turned it down.</p>
+      <p>Then I led the Plunk Foundation, where we built consent-first safety technology for children, women and veterans. Today I’m a PhD candidate at the University of Cincinnati, working on AI that can explain its own decisions.</p>
+      <p>I’ve been the founder with the offer on the table, and I’ve been the researcher reading the fine print. You get both of them on stage.</p>
     </div>
   </section>
 
-  <section id="credentials">
-    <p class="section-label">Credentials</p>
-    <div class="cred-strip">
-      <span class="cred-tag">10 Years — For-Profit Founder &amp; President</span>
-      <span class="cred-tag">5 Years — Nonprofit Founder &amp; Executive Director</span>
-      <span class="cred-tag">PhD Candidate — UC AI &amp; Aerospace</span>
-      <span class="cred-tag">AIGP</span>
-      <a class="cred-tag" href="https://www.credential.net/c76404ae-8de9-4aeb-b853-19fd685b3d37" target="_blank" rel="noopener">CIPP/US</a>
-      <a class="cred-tag" href="https://www.credential.net/16376e23-8e10-4ccb-8e09-62d6f15b857e" target="_blank" rel="noopener">CIPM</a>
-      <a class="cred-tag" href="https://www.credential.net/83e1e4d8-36cc-42f3-8522-982aa4b596c3?key=947ea2d0ea164d5d0a81768ec8a5e6b8d426b694019b7714230bb5966074ff7f" target="_blank" rel="noopener">CIPT</a>
-      <a class="cred-tag" href="https://www.credential.net/d85d261d-c602-4dd4-a391-4321b3347646" target="_blank" rel="noopener">FIP</a>
-      <a class="cred-tag" href="https://www.credential.net/47bea0bc-933a-44e1-ae7d-961a05f48c32?key=6ce0bf75d9eb1b9344caa9aa473f2eaa4c11196787595167bf7c9565c9cadac1" target="_blank" rel="noopener">IAPP Chapter Chair</a>
-      <a class="cred-tag" href="https://www.credential.net/10683ba7-6a8e-410c-ba45-be6eb2d8cf61?key=0fd58b057d6ad40b76d712292e933b1e907f1c2c2c1ce6a5abc78dd99dc8ec86" target="_blank" rel="noopener">Young Privacy Professional</a>
-      <span class="cred-tag">Eagle Scout</span>
+  <section class="band proof">
+    <div>
+      <h2>Where I’ve spoken</h2>
+      <ul class="rows">
+        <li><b>NAFIPS</b><span class="yr">2026</span><small>Two first-author research talks</small></li>
+        <li><b>Queen City Con</b><span class="yr">2025</span><small>Has AI Killed Privacy?</small></li>
+        <li><b>MidwestCon</b><span class="yr">2024, 2025, 2026</span><small>AI and Privacy</small></li>
+        <li><b>Innovate Nashville</b><span class="yr">2025</span><small>Cybersecurity summit</small></li>
+        <li><b>Cincy AI Week</b><span class="yr">2024, 2025</span><small>Privacy Means Business</small></li>
+        <li><b>AFP Greater Cincinnati</b><span class="yr">2024</span><small>How to Fund Technology</small></li>
+      </ul>
+    </div>
+    <div id="watch">
+      <h2>Hear me first</h2>
+      <ul class="rows">
+        <li><a href="https://youtu.be/FfDfTQ9K-Eo" target="_blank" rel="noopener"><b>Why We Walked Away From $14 Million to Protect User Data</b></a><small>Cincinnati Podcast Studio, with Brian Erickson</small></li>
+        <li><a href="https://www.youtube.com/watch?v=UWAaFwwGhWg&amp;t=342s" target="_blank" rel="noopener"><b>Grassroots Privacy, Explainable AI and the Student Data Crisis</b></a><small>The Data Diva, episode 199, with Debbie Reynolds</small></li>
+        <li><a href="https://youtu.be/7VBS_tAqiHc" target="_blank" rel="noopener"><b>Encrypting Freedom: AI and the Data Battle</b></a><small>Disruption Now, episode 169</small></li>
+        <li><a href="https://www.wvxu.org/show/cincinnati-edition/2025-07-15/opt-out-ai-should-you" target="_blank" rel="noopener"><b>How to opt out of AI, and should you?</b></a><small>Cincinnati Edition on 91.7 WVXU</small></li>
+      </ul>
     </div>
   </section>
 
-  <section id="scale">
-    <p class="section-label">Scale</p>
-    <div class="stats-row">
-      <div class="stat">
-        <div class="stat-number">15</div>
-        <div class="stat-label">Years Founded &amp; Led</div>
-      </div>
-      <div class="stat">
-        <div class="stat-number">30M+</div>
-        <div class="stat-label">People Served</div>
-      </div>
-      <div class="stat">
-        <div class="stat-number">$252M</div>
-        <div class="stat-label">Peak Valuation</div>
+  <section class="band kit" id="bio-kit">
+    <div>
+      <h2>A bio for your program</h2>
+      <div class="acts">
+        <button class="btn" type="button" id="copy-bio">Copy the bio</button>
+        <a class="btn line" href="john-speaking.jpg" target="_blank">Open the photo</a>
       </div>
     </div>
+    <blockquote id="bio">John P. Cavanaugh is a privacy technologist, founder and PhD candidate at the University of Cincinnati’s AI BIO Lab. He co-founded Plunk Student Community at 19 and turned down a $13.8 million buyout rather than sell user data. He chairs the Cincinnati chapter of IAPP KnowledgeNet, serves on the Ohio Attorney General’s Human Trafficking Commission, and holds the AIGP, CIPP/US, CIPM, CIPT and FIP credentials.</blockquote>
   </section>
 
-  <section id="work">
-    <p class="section-label">Speaking</p>
-    <p class="connect-desc">
-      One offer, kept simple: book John for a presentation, keynote, or panel — $500 flat.
-      AI governance, privacy, explainable AI, and the surveillance economy, delivered by
-      someone who built the technology, published the research, and paid the price of the principle.
-    </p>
-    <a class="service-cta" href="speaking.html">See talks &amp; book →</a>
+  <section class="band book" id="book">
+    <h2>Tell me about your event.</h2>
+    <p>Send your date, your organization, your speaker budget range and what you’re planning. You’ll hear back from me within two business days.</p>
+    <a class="btn" href="book.html" data-umami-event="book-click">Book me to speak</a>
   </section>
-
-  <section id="advisory">
-    <p class="section-label">Advisory &amp; Board</p>
-    <div class="advisory-grid">
-      <a class="advisory-item" href="https://alloydev.org" target="_blank" rel="noopener">
-        <div>
-          <div class="advisory-name">Alloy Development Co.</div>
-          <div class="advisory-desc">Top-10 global startup incubator and economic development partner in Cincinnati.</div>
-        </div>
-        <span class="advisory-tag">Advisor</span>
-      </a>
-      <a class="advisory-item" href="https://app.rentscorehq.com/" target="_blank" rel="noopener">
-        <div>
-          <div class="advisory-name">RentScore</div>
-          <div class="advisory-desc">Rental transparency platform turning lived renter experiences into actionable ratings.</div>
-        </div>
-        <span class="advisory-tag">Advisor</span>
-      </a>
-      <div class="advisory-item">
-        <div>
-          <div class="advisory-name">MEDIA Africa</div>
-          <div class="advisory-desc">Equipping journalists across Nigeria with digital street smarts and privacy protection.</div>
-        </div>
-        <span class="advisory-tag">Advisor</span>
-      </div>
-      <a class="advisory-item" href="https://www.madeincincinnati.co/" target="_blank" rel="noopener">
-        <div>
-          <div class="advisory-name">Made in Cincinnati — Responsible AI Certification</div>
-          <div class="advisory-desc">Regional certification recognizing human-centered AI across Greater Cincinnati and Northern Kentucky.</div>
-        </div>
-        <span class="advisory-tag">Advisor</span>
-      </a>
-      <a class="advisory-item" href="https://arachnidsys.com/" target="_blank" rel="noopener">
-        <div>
-          <div class="advisory-name">Arachnid Systems</div>
-          <div class="advisory-desc">AI-powered autonomous inspection robotics for aerospace, defense, energy, and space. Active with NASA KSC, AFRL, and DIU.</div>
-        </div>
-        <span class="advisory-tag">Board</span>
-      </a>
-      <div class="advisory-item">
-        <div>
-          <div class="advisory-name">SHIELD</div>
-          <div class="advisory-desc">Global Online Safety Conference — 11,200+ attendees across inaugural year of programming. Co-founder and voting board member.</div>
-        </div>
-        <span class="advisory-tag">Board</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="press">
-    <p class="section-label">Selected Press</p>
-    <ul class="press-list">
-      <li><a href="https://moversmakers.org/2024/10/01/notables-in-ai/" target="_blank" rel="noopener">AI Notable <span class="pub">Movers &amp; Makers, 2024</span></a></li>
-      <li><a href="https://www.datagrail.io/blog/data-privacy/announcing-our-2025-data-privacy-heroes/" target="_blank" rel="noopener">2025 Data Privacy Hero — Top Nominated <span class="pub">DataGrail</span></a></li>
-      <li><a href="https://www.datagrail.io/blog/data-privacy/protecting-your-purpose-how-nonprofits-can-navigate-privacy-laws-data-risks-and-limited-resources/" target="_blank" rel="noopener">How Nonprofits Can Navigate Privacy Laws &amp; Data Risks <span class="pub">DataGrail</span></a></li>
-      <li><a href="https://ucdigitalfutures.com/new-partnership-help-vulnerable-families/" target="_blank" rel="noopener">New Partnership to Help Vulnerable Families <span class="pub">UC Digital Futures</span></a></li>
-      <li><a href="https://youtu.be/FfDfTQ9K-Eo" target="_blank" rel="noopener">Why We Walked Away From $14 Million to Protect User Data <span class="pub">Cincinnati Podcast Studio</span></a></li>
-      <li><a href="https://www.youtube.com/watch?v=UWAaFwwGhWg&t=342s" target="_blank" rel="noopener">Grassroots Privacy, Explainable AI &amp; the Student Data Crisis <span class="pub">The Data Diva — E199</span></a></li>
-      <li><a href="https://youtu.be/7VBS_tAqiHc" target="_blank" rel="noopener">Encrypting Freedom: AI &amp; The Data Battle <span class="pub">Disruption Now — E169</span></a></li>
-      <li><a href="https://youtu.be/iO3y6u__ybE" target="_blank" rel="noopener">Data Privacy &amp; The Digital Divide <span class="pub">Mutual Exchange Radio</span></a></li>
-      <li><a href="https://youtu.be/pidFhX96lsQ" target="_blank" rel="noopener">Privacy as a Grassroots Movement <span class="pub">Masters of Privacy</span></a></li>
-      <li><a href="https://cincyaiweek.sched.com/event/1dlpq/panel-responsible-ai-safety-security-and-privacy" target="_blank" rel="noopener">Panel: Responsible AI Safety, Security &amp; Privacy <span class="pub">Cincy AI Week</span></a></li>
-      <li><a href="https://afpglobal.org/events/afp-oh-greater-cincinnati-chapter-event-how-make-digital-development-program-not-overhead" target="_blank" rel="noopener">How to Fund Technology as a Program <span class="pub">AFP Greater Cincinnati</span></a></li>
-      <li><a href="https://c4ss.org/content/59658" target="_blank" rel="noopener">Data Privacy &amp; The Digital Divide <span class="pub">Center for a Stateless Society</span></a></li>
-    </ul>
-  </section>
-
-  <section id="experience">
-    <p class="section-label">Experience</p>
-    <div class="timeline">
-      <div class="tl-item">
-        <span class="tl-year">2025–Now</span>
-        <div>
-          <div class="tl-role">Graduate Researcher</div>
-          <div class="tl-org">University of Cincinnati — AI BIO Lab</div>
-          <div class="tl-desc">Top-5 fuzzy systems lab in the world. Research in XAI, differential privacy, and certifiable AI under Dr. Kelly Cohen.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-year">2025–Now</span>
-        <div>
-          <div class="tl-role">AI Systems Engineer</div>
-          <div class="tl-org">Builds &amp; Builders</div>
-          <div class="tl-desc">Designing the entire AI system from the ground up — XAI, privacy by design, fuzzy logic, graph databases, and vector databases — for a workforce operations platform.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-year">2025–Now</span>
-        <div>
-          <div class="tl-role">AI Operations</div>
-          <div class="tl-org">DisruptionNow</div>
-          <div class="tl-desc">Strengthening Midwest businesses through AI operations, anchored by MidwestCon and regional programming.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-year">2025–Now</span>
-        <div>
-          <div class="tl-role">Chapter Chair</div>
-          <div class="tl-org">IAPP KnowledgeNet — Cincinnati</div>
-          <div class="tl-desc">Leading the regional chapter of the world's largest privacy professional organization.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-year">2024–Now</span>
-        <div>
-          <div class="tl-role">Program Manager, Risk &amp; Responsible AI</div>
-          <div class="tl-org">Cincinnati AI Catalyst (CAIC)</div>
-          <div class="tl-desc">AI risk framework across 16 counties in Greater Cincinnati. $3M in grants submitted. ~10,000 people reached.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-year">2025–Now</span>
-        <div>
-          <div class="tl-role">Human Trafficking Commission Member</div>
-          <div class="tl-org">Ohio Attorney General's Office</div>
-          <div class="tl-desc">Awareness &amp; Prevention. Current project anticipated to reach 200,000 Ohioans.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-year">2023–Now</span>
-        <div>
-          <div class="tl-role">Founder &amp; Executive Director</div>
-          <div class="tl-org">Plunk Foundation</div>
-          <div class="tl-desc">Consent-first AI safety platform serving 30M+ children, women, and veterans. Open-source digital safety infrastructure — a $20M project.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-year">2013–2022</span>
-        <div>
-          <div class="tl-role">Co-Founder &amp; President</div>
-          <div class="tl-org">Plunk Student Community</div>
-          <div class="tl-desc">Started at 19. 10,000 students in month one. $350K seed raised. Evaluated at $252M during Series A. Turned down a $13.8M buyout when asked to sell user data.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <p class="section-label">Projects &amp; Research</p>
-    <div class="project-list">
-      <div class="project">
-        <div class="project-header">
-          <a class="project-title" href="https://github.com/JetHayes/fuzzy-augmentation" target="_blank" rel="noopener">Fuzzy Feature Augmentation for Privacy-Preserving ML</a>
-          <span class="project-badge">🏅 NAFIPS 2026 Honorable Mention</span>
-        </div>
-        <p class="project-desc">First-author. Improving model robustness under noise perturbation using fuzzy feature augmentation. North American Fuzzy Information Processing Society, 2026.</p>
-      </div>
-      <div class="project">
-        <div class="project-header">
-          <a class="project-title" href="https://github.com/JetHayes/fuzzy-peer-feedback-prioritization" target="_blank" rel="noopener">Fuzzy Logic for Intelligent Prioritization of Student Peer Review Feedback</a>
-          <span class="project-badge">NAFIPS 2026</span>
-        </div>
-        <p class="project-desc">First-author. Fuzzy inference systems applied to rank and surface actionable peer feedback at scale.</p>
-      </div>
-      <div class="project">
-        <div class="project-header">
-          <span class="project-title">Full-Stack AI System — Builds &amp; Builders</span>
-          <span class="project-badge">In Production</span>
-        </div>
-        <p class="project-desc">Ground-up AI architecture combining fuzzy logic, graph databases, and vector databases — built with XAI principles and privacy by design.</p>
-      </div>
-      <div class="project">
-        <div class="project-header">
-          <a class="project-title" href="https://ucdigitalfutures.com/new-partnership-help-vulnerable-families/" target="_blank" rel="noopener">Privacy-by-Design Coordination Layer — Plunk Foundation × UC</a>
-          <span class="project-badge">Partnership</span>
-        </div>
-        <p class="project-desc">Consent-first infrastructure enabling social service agencies to act as one team without re-exposing vulnerable families' data.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="connect">
-    <p class="section-label">Connect</p>
-    <p class="connect-desc">
-      If you're building something that matters — a company, a coalition, a system —
-      and you need someone who has done it before and will tell you the truth,
-      let's talk.
-    </p>
-    <div class="social-links">
-      <a href="https://tally.so/r/A7QooN" target="_blank" rel="noopener" style="background:var(--accent);color:var(--bg);border-color:var(--accent);">Get in touch →</a>
-      <a href="https://linkedin.com/in/privacy-evangelist" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/JetHayes" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </section>
-
-  <footer>
-    <p>© <span id="yr"></span> John Cavanaugh · johnpcavanaugh.com · <a href="privacy.html">Privacy</a></p>
-  </footer>
-
-</div>
-
+</main>
+<footer>
+  <span>© <span data-year>2026</span> John P. Cavanaugh, Cincinnati</span>
+  <a href="https://linkedin.com/in/privacy-evangelist" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://github.com/JetHayes" target="_blank" rel="noopener">GitHub</a>
+  <a href="privacy.html">Privacy</a>
+</footer>
 <script src="js/site.js"></script>
-
 </body>
 </html>

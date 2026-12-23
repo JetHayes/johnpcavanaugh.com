@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /parked/
+Disallow: /worker/
 
 Sitemap: https://johnpcavanaugh.com/sitemap.xml

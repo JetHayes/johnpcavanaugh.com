@@ -1,70 +1,53 @@
-// Shared site behavior: year, grain overlay, theme toggle, mobile drawer
-
-var yrEl = document.getElementById('yr');
-if (yrEl) yrEl.textContent = new Date().getFullYear();
-
-function generateGrain() {
-  const canvas = document.getElementById('grain-overlay');
-  if (!canvas) return;
-  const size = 250;
-  canvas.width = size;
-  canvas.height = size;
-  const ctx = canvas.getContext('2d');
-  const imageData = ctx.createImageData(size, size);
-  for (let i = 0; i < imageData.data.length; i += 4) {
-    const val = Math.random() * 255;
-    imageData.data[i] = val;
-    imageData.data[i + 1] = val;
-    imageData.data[i + 2] = val;
-    imageData.data[i + 3] = 255;
-  }
-  ctx.putImageData(imageData, 0, 0);
-  const dataURL = canvas.toDataURL('image/png');
-  canvas.style.backgroundImage = `url(${dataURL})`;
-  canvas.style.backgroundRepeat = 'repeat';
-  canvas.style.backgroundSize = `${size}px ${size}px`;
-  canvas.style.position = 'fixed';
-  canvas.style.inset = '0';
-  canvas.style.width = '100vw';
-  canvas.style.height = '100vh';
-  canvas.style.pointerEvents = 'none';
-  canvas.style.zIndex = '-1';
-  canvas.style.opacity = '0.04';
-  canvas.width = 1;
-  canvas.height = 1;
+// Analytics (Umami). Never loads if the browser sends Global Privacy Control or
+// Do Not Track, or if the visitor opted out on the privacy page.
+var OPT_OUT = 'umami.disabled';
+function optedOut() {
+  try { return !!localStorage.getItem(OPT_OUT); } catch (e) { return false; }
+}
+var signal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+if (!signal && !optedOut() && /(^|\.)johnpcavanaugh\.com$/.test(location.hostname)) {
+  var u = document.createElement('script');
+  u.src = 'https://cloud.umami.is/script.js';
+  u.dataset.websiteId = '149889af-f9c3-4bf7-92f7-9495e162f4c6';
+  u.dataset.excludeSearch = 'true';
+  document.head.appendChild(u);
 }
 
-generateGrain();
-
-function toggleTheme() {
-  const html = document.documentElement;
-  const isDark = html.getAttribute('data-theme') === 'dark';
-  html.setAttribute('data-theme', isDark ? 'light' : 'dark');
-  document.getElementById('theme-label').textContent = isDark ? '☾ dark' : '☀ light';
-  localStorage.setItem('theme', isDark ? 'light' : 'dark');
+// Opt-out button on the privacy page.
+var out = document.getElementById('opt-out-button');
+if (out) {
+  var note = document.getElementById('opt-out-status');
+  var show = function () {
+    out.textContent = optedOut() ? 'Count my visits again' : 'Don’t count my visits';
+    note.textContent = optedOut() ? 'Your visits aren’t being counted in this browser.' : '';
+  };
+  if (signal) {
+    out.hidden = true;
+    note.textContent = 'Your browser already asks sites not to track you, so your visits aren’t being counted.';
+  } else show();
+  out.addEventListener('click', function () {
+    try { if (optedOut()) localStorage.removeItem(OPT_OUT); else localStorage.setItem(OPT_OUT, '1'); show(); }
+    catch (e) { note.textContent = 'This browser won’t let the site save your choice. Turning on Global Privacy Control or Do Not Track also works.'; }
+  });
 }
 
-function toggleDrawer() {
-  const drawer = document.getElementById('nav-drawer');
-  const btn = document.getElementById('hamburger');
-  const isOpen = drawer.classList.toggle('open');
-  btn.setAttribute('aria-expanded', isOpen);
-  btn.textContent = isOpen ? '✕' : '☰';
-}
+document.querySelectorAll('[data-year]').forEach(function (el) {
+  el.textContent = new Date().getFullYear();
+});
 
-function closeDrawer() {
-  const drawer = document.getElementById('nav-drawer');
-  const btn = document.getElementById('hamburger');
-  drawer.classList.remove('open');
-  btn.setAttribute('aria-expanded', false);
-  btn.textContent = '☰';
-}
+// Hero: clear or restore the blurred letters.
+var swap = document.getElementById('letters');
+if (swap) swap.addEventListener('click', function () {
+  var on = document.getElementById('question').classList.toggle('back');
+  swap.textContent = on ? 'Blur it again' : 'Clear the blur';
+});
 
-(function() {
-  const saved = localStorage.getItem('theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  const theme = saved || (prefersDark ? 'dark' : 'light');
-  document.documentElement.setAttribute('data-theme', theme);
-  const label = document.getElementById('theme-label');
-  if (label) label.textContent = theme === 'dark' ? '☀ light' : '☾ dark';
-})();
+// Copy the program bio.
+var copy = document.getElementById('copy-bio');
+if (copy) copy.addEventListener('click', function () {
+  var text = document.getElementById('bio').textContent.trim().replace(/\s+/g, ' ');
+  navigator.clipboard.writeText(text).then(
+    function () { copy.textContent = 'Bio copied'; },
+    function () { copy.textContent = 'Select the text to copy it'; }
+  );
+});

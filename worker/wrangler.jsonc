@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "speaking-form",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "forms.johnpcavanaugh.com", "custom_domain": true }],
+  "observability": { "enabled": false },
+  "vars": {
+    "FROM": "form@johnpcavanaugh.com",
+    "TO": "bookings@johnpcavanaugh.com"
+  },
+  "send_email": [{ "name": "EMAIL", "destination_address": "bookings@johnpcavanaugh.com" }],
+  "ratelimits": [{ "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }]
+}

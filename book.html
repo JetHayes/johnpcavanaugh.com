@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book John P. Cavanaugh to speak</title>
+  <meta name="description" content="Tell John about your event. He replies within two business days." />
+  <link rel="canonical" href="https://johnpcavanaugh.com/book.html" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cloud.umami.is; connect-src 'self' https://forms.johnpcavanaugh.com https://cloud.umami.is https://gateway.umami.is;" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/site.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://johnpcavanaugh.com/book.html" />
+  <meta property="og:title" content="Book John P. Cavanaugh to speak" />
+  <meta property="og:description" content="Tell John about your event. He replies within two business days." />
+  <meta property="og:image" content="https://johnpcavanaugh.com/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="index.html">John P. Cavanaugh</a>
+  <nav aria-label="Main">
+    <a href="index.html#talks">Topics</a>
+    <a href="index.html#watch">Watch</a>
+    <a href="about.html">About</a>
+    <a href="book.html" aria-current="page">Book John</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="intro">
+    <h1>Tell me about your event</h1>
+    <p>It takes about two minutes. I read these myself, and you’ll hear back within two business days.</p>
+  </section>
+  <section class="ask" id="ask">
+    <form id="book-form" novalidate>
+      <div class="wide"><label for="talk">Which topic?</label><select id="talk" name="talk"><option value="">Not sure yet, help me pick</option><option value="privacy">Has AI killed privacy?</option><option value="brakes">The innovation is the brakes</option><option value="harms">Global AI harms</option><option value="question">The $13.8 million question</option><option value="lifecycle">The surveillance capital lifecycle</option><option value="custom">Something else, I have a topic in mind</option></select></div>
+      <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="120" required /></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required /></div>
+      <div><label for="org">Organization</label><input id="org" name="org" autocomplete="organization" maxlength="200" required /></div>
+      <div><label for="when">When is it? (optional)</label><input id="when" name="when" maxlength="120" aria-describedby="when-h" /><small id="when-h">A date or a month is fine.</small></div>
+      <div><label for="where">Where is it? (optional)</label><input id="where" name="where" maxlength="200" aria-describedby="where-h" /><small id="where-h">A city, or online.</small></div>
+      <div><label for="size">How many people? (optional)</label><input id="size" name="size" maxlength="60" aria-describedby="size-h" /><small id="size-h">A rough guess is fine.</small></div>
+      <fieldset class="wide">
+        <legend>Your speaker budget, in US dollars</legend>
+        <div class="range">
+          <label for="low">From<input id="low" name="low" inputmode="numeric" maxlength="12" /></label>
+          <label for="high">To<input id="high" name="high" inputmode="numeric" maxlength="12" /></label>
+        </div>
+        <label class="check" for="unset"><input type="checkbox" id="unset" name="unset" />We haven’t set a budget yet</label>
+      </fieldset>
+      <div class="wide"><label for="about" id="about-l">What are you planning? (optional)</label><textarea id="about" name="about" rows="5" maxlength="3000"></textarea></div>
+      <div class="trap" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off" /></div>
+      <p class="wide status" id="status" role="alert"></p>
+      <div class="wide"><button class="btn" id="send">Send to John</button></div>
+      <p class="wide">What you type is emailed to me and isn’t stored by this website. <a href="privacy.html">How I handle it</a></p>
+      <noscript><p class="wide">This form needs JavaScript. You can also email bookings@johnpcavanaugh.com.</p></noscript>
+    </form>
+  </section>
+</main>
+<footer>
+  <span>© <span data-year>2026</span> John P. Cavanaugh, Cincinnati</span>
+  <a href="https://linkedin.com/in/privacy-evangelist" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://github.com/JetHayes" target="_blank" rel="noopener">GitHub</a>
+  <a href="privacy.html">Privacy</a>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/book.js"></script>
+</body>
+</html>
