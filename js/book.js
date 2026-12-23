@@ -30,7 +30,11 @@
     status.classList.toggle('fail', !!text);
     if (field) field.focus();
   }
-  function money(el) { return Number(el.value.replace(/[$,\s]/g, '').replace(/k$/i, '000')); }
+  function money(el) {
+    var v = el.value.replace(/[$,\s]/g, '');
+    var k = /k$/i.test(v);
+    return Number(k ? v.slice(0, -1) || NaN : v) * (k ? 1000 : 1);
+  }
 
   function problem() {
     if (!$('name').value.trim()) return ['Add your name.', $('name')];
