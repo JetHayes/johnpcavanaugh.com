@@ -12,7 +12,7 @@ Takes the form on `/book.html` and emails it to John. It keeps no copy and logs 
 3. If DNSSEC is on at GoDaddy, turn it off. Then replace GoDaddy's nameservers with the two Cloudflare gives you.
 4. When Cloudflare says the domain is active, go to **Compute > Email Service > Email Sending** and onboard `johnpcavanaugh.com`.
 5. Add `bookings@johnpcavanaugh.com` as a destination address and click the link in the email Cloudflare sends.
-6. Deploy from this folder: `npx wrangler login`, then `npx wrangler deploy`.
+6. In **Workers & Pages**, import this repo as `speaking-form` with root directory `worker`, no build command, and deploy command `npx wrangler deploy`. Set the production branch to the one that holds this folder: `speaking-first` until the redesign is merged, then `main`.
 
 ## Test before the new site goes live
 
