@@ -1,115 +1,131 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — John Cavanaugh</title>
-  <meta name="description" content="Privacy policy for johnpcavanaugh.com. Cookieless, Privacy by Design analytics only." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy policy | John P. Cavanaugh</title>
+  <meta name="description" content="Privacy policy for johnpcavanaugh.com. No cookies, visit statistics you can turn off, and no selling your information." />
   <link rel="canonical" href="https://johnpcavanaugh.com/privacy.html" />
-
-  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://johnpcavanaugh.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; connect-src 'self' https://cloud.umami.is https://gateway.umami.is;" />
-
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cloud.umami.is; connect-src 'self' https://forms.johnpcavanaugh.com https://cloud.umami.is https://gateway.umami.is;" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="alternate icon" href="favicon.ico" />
-  <link rel="stylesheet" href="css/base.css" />
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="149889af-f9c3-4bf7-92f7-9495e162f4c6"></script>
+  <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/site.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://johnpcavanaugh.com/privacy.html" />
+  <meta property="og:title" content="Privacy policy | John P. Cavanaugh" />
+  <meta property="og:description" content="Privacy policy for johnpcavanaugh.com. No cookies, visit statistics you can turn off, and no selling your information." />
+  <meta property="og:image" content="https://johnpcavanaugh.com/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
 </head>
-<body>
-
-<nav class="site-nav" role="navigation" aria-label="Main navigation">
-  <div class="nav-inner">
-    <a class="nav-logo" href="index.html">John <span>P.</span> Cavanaugh</a>
-    <ul class="nav-links">
-      <li><a href="speaking.html">Speaking</a></li>
-      <li><a href="index.html#featured">Featured</a></li>
-      <li><a href="index.html#advisory">Advisory</a></li>
-      <li><a href="index.html#press">Press</a></li>
-      <li><a href="index.html#experience">Experience</a></li>
-      <li><a href="index.html#connect">Connect</a></li>
-      <li>
-        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode">
-          <span id="theme-label">☀ light</span>
-        </button>
-      </li>
-    </ul>
-    <div class="nav-right">
-      <button class="nav-hamburger" onclick="toggleDrawer()" aria-label="Open menu" aria-expanded="false" id="hamburger">☰</button>
-    </div>
-  </div>
-</nav>
-
-<div class="nav-drawer" id="nav-drawer" role="menu">
-  <a href="speaking.html">Speaking</a>
-  <a href="index.html#featured">Featured</a>
-  <a href="index.html#advisory">Advisory</a>
-  <a href="index.html#press">Press</a>
-  <a href="index.html#experience">Experience</a>
-  <a href="index.html#connect">Connect</a>
-</div>
-
-<canvas id="grain-overlay"></canvas>
-
-<div class="wrap">
-
-  <header>
-    <p class="eyebrow">Privacy Policy</p>
-    <h1 class="page-h1">Written by a human.</h1>
-  </header>
-
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="index.html">John P. Cavanaugh</a>
+  <nav aria-label="Main">
+    <a href="index.html#talks">Topics</a>
+    <a href="index.html#watch">Watch</a>
+    <a href="about.html">About</a>
+    <a href="book.html">Book John</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="intro"><h1>Privacy in plain English</h1></section>
   <section class="prose">
-    <p class="policy-meta">johnpcavanaugh.com · Last updated July 18, 2026</p>
+    <p class="policy-meta">Last updated December 24, 2026</p>
 
-    <h2>TL;DR:</h2>
-    <p>This site doesn't use cookies. It doesn't track you across the web. It doesn't sell, share, or monetize anything about you. I turned down a lot of money once specifically to avoid doing that, and I'm not starting here.</p>
-    <p>Here's the complete picture of what this site touches and why:</p>
+    <h2>The short version</h2>
+    <p>This site doesn’t use cookies. It doesn’t follow you across the web, and I don’t sell anything about you. I turned down a lot of money once to avoid doing that, and I’m not starting here.</p>
+    <p>Two things do get collected: basic statistics about visits, which you can <a href="#opt-out">turn off</a>, and whatever you choose to send me through the booking form.</p>
 
-    <h2>What this site collects</h2>
-    <p><strong>Anonymous visit statistics.</strong> I use <a href="https://umami.is" target="_blank" rel="noopener">Umami</a>, a privacy-focused analytics tool, to understand things like how many people visit, which pages they read, and what country they're visiting from. Umami is cookieless: it stores nothing on your device, doesn't fingerprint you, and doesn't follow you to other websites. The statistics I see are aggregate only. For example, I can see that a page got 40 visits but I can't see <em>who</em> visited it. Your IP address is used transiently to derive coarse, non-identifying information (like country) and is not stored.</p>
-    <p><strong>Information you choose to send me.</strong> If you fill out the contact form, I receive what you type — typically your name, email address, message, and qualifying questions. That's it, and only because you chose to send it. Forms on this site are provided by <a href="https://tally.so" target="_blank" rel="noopener">Tally</a>, which processes your submission and delivers it to me. Tally's own privacy policy governs their processing as a service provider and was chosen by me based on its privacy-centric methodlogies.</p>
+    <h2>Who’s responsible</h2>
+    <p>That’s me, John P. Cavanaugh, in Cincinnati, Ohio. For anything about your privacy on this site, email john@johnpcavanaugh.com.</p>
 
-    <h2>What this site does not do</h2>
-    <ul>
-      <li>No cookies, of any kind — which is why there's no cookie banner</li>
-      <li>No advertising or ad networks</li>
-      <li>No cross-site tracking, retargeting pixels, or social media trackers</li>
-      <li>No selling, renting, or sharing of your information with anyone</li>
-      <li>No profiling or automated decision-making</li>
-    </ul>
+    <h2>Visit statistics</h2>
+    <p>I use <a href="https://umami.is" target="_blank" rel="noopener">Umami</a> to see how many people visit, which pages they read, what site sent them, and roughly where they are. It also records the type of device and browser, screen size and language.</p>
+    <p>Umami uses your IP address and browser details to make a temporary ID, so it can tell one visit from another. It doesn’t give me your name, and it doesn’t follow you to other sites.</p>
+    <p>I also count four steps on the way to a booking: someone picks a topic, opens the form, starts filling it in, and sends it. Those counts include which topic was picked. They never include anything typed into the form.</p>
+    <p><strong>Why I’m allowed to:</strong> I have a legitimate interest in knowing whether this site works. You can object at any time by turning it off.</p>
 
-    <h2>How I use what you send me</h2>
-    <p>If you contact me, I use your information for exactly one purpose: responding to you. If you inquire about speaking or consulting, I'll use it to follow up on that conversation. You will not be added to any list without explicitly opting in.</p>
+    <h2 id="opt-out">Turn off visit counting</h2>
+    <p>If your browser sends a Global Privacy Control or Do Not Track signal, the analytics never load. You can also turn them off here. Your choice is saved in this browser only, because the site needs somewhere to remember it.</p>
+    <p><button class="btn line" type="button" id="opt-out-button">Don’t count my visits</button></p>
+    <p id="opt-out-status" role="status"></p>
 
-    <h2>Retention</h2>
-    <p>Contact form submissions are kept as long as needed to handle our correspondence, then deleted. Aggregate analytics contain no personal information and are retained indefinitely as simple counts.</p>
+    <h2>The booking form</h2>
+    <p>If you fill it out, I get what you typed: your name, email address, organization, budget range, and what you tell me about the event. I use it to answer you, plan the event and agree on terms. I won’t add you to a mailing list.</p>
+    <p>The form goes through a small program I run on Cloudflare, which turns it into an email to me. My program keeps no copy. It checks your IP address for up to a minute to block spam and leaves it out of the email. I also keep a short log of inquiries with the organization, event date, topic, budget and where things stand.</p>
+    <p><strong>Do you have to fill it in?</strong> No. If you use the form, I need your name, email, organization and an answer about budget, or it won’t send. You can email me instead and share as little as you like.</p>
+    <p><strong>Why I’m allowed to:</strong> you asked me to talk about a possible booking, and I need these details to do that. If you’re writing for your organization, I rely on my legitimate interest in answering you. The spam check relies on my legitimate interest in keeping the form usable.</p>
+
+    <h2>How long I keep things</h2>
+    <dl class="log">
+      <dt>Inquiries that don’t book</dt><dd>12 months after we last spoke, then I delete them.</dd>
+      <dt>Inquiries that do</dt><dd>Until the event is finished. After that I keep only what I need for tax and business records.</dd>
+      <dt>Visit statistics</dt><dd>As long as my Umami plan stores them.</dd>
+    </dl>
+
+    <h2>Who else handles it</h2>
+    <dl class="log">
+      <dt>Cloudflare</dt><dd>Runs the booking form, delivers it to my inbox and manages this site’s domain. It sees your IP address when you send the form, and may keep technical records of the delivery. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Privacy policy</a></dd>
+      <dt>Proton</dt><dd>Holds my inbox, where inquiries end up, and my log of them. <a href="https://proton.me/legal/privacy" target="_blank" rel="noopener">Privacy policy</a></dd>
+      <dt>Umami</dt><dd>Runs the visit statistics. <a href="https://umami.is/privacy" target="_blank" rel="noopener">Privacy policy</a></dd>
+      <dt>GitHub</dt><dd>Hosts this site and may log IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Privacy statement</a></dd>
+    </dl>
+    <p>I don’t give your information to anyone else unless the law requires it.</p>
+
+    <h2>If you’re outside the United States</h2>
+    <p>I’m in the United States, so anything you send me comes here. Cloudflare, Umami and GitHub are American companies too. Cloudflare says it relies on the EU-U.S. Data Privacy Framework and the European Commission’s standard contractual clauses when it moves data out of Europe. Proton is in Switzerland, which the European Commission recognizes as protecting personal data adequately. Email me if you want to know more about these safeguards.</p>
 
     <h2>Your rights</h2>
-    <p>Depending on where you live, you may have legal rights to access, correct, or delete personal information under laws like the GDPR or U.S. state privacy laws. In practice, the only personal information I could hold about you is what you sent through the contact form. If you'd like it deleted, corrected, or a copy of it, just ask.</p>
-
-    <h2>Third-party services</h2>
+    <p>The law where you live may give you some of these. I’ll honor them wherever you are. You can ask me to:</p>
     <ul>
-      <li><strong>Umami</strong> — cookieless, aggregate analytics</li>
-      <li><strong>Tally</strong> — contact form processing</li>
-      <li><strong>GitHub Pages</strong> — serves this site over HTTPS; GitHub may log requests (including IP addresses) for security and operational purposes, per GitHub's privacy statement</li>
+      <li>Show you what I have about you, and give you a copy you can take elsewhere</li>
+      <li>Correct it</li>
+      <li>Delete it</li>
+      <li>Stop using it, or limit how I use it, while we sort out a concern</li>
     </ul>
-    <p>Each processes only what's necessary to provide its service.</p>
+    <p>Email me and I’ll answer within a month. It’s free. If you’re in the EU or UK and don’t like how I handled something, you can also complain to <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank" rel="noopener">your data protection authority</a> or <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">the ICO</a>.</p>
 
-    <h2>Contact</h2>
-    <p>Questions, requests, or anything else about your privacy on this site:<br />
-    <strong>John Cavanaugh</strong> · write2johncavs@protonmail.com</p>
+    <h2>What this site doesn’t do</h2>
+    <ul>
+      <li>Use cookies</li>
+      <li>Show ads or work with ad networks</li>
+      <li>Load tracking pixels or social media trackers</li>
+      <li>Sell or rent your information</li>
+      <li>Profile you or make automated decisions about you</li>
+    </ul>
 
     <h2>Changes</h2>
-    <p>If this policy changes, I'll update the date at the top and highlight the changes in a notes section. Since the my approach is "collect as close to nothing as possible," don't expect much drama here.</p>
-  </section>
-
-  <footer>
-    <p>© <span id="yr"></span> John Cavanaugh · johnpcavanaugh.com · <a href="privacy.html">Privacy</a></p>
-  </footer>
-
-</div>
-
+    <p>If this policy changes, I’ll update the date at the top and list what changed below. My approach is to collect as close to nothing as possible, so don’t expect much drama here.</p>
+    <dl class="log">
+      <dt>December 24, 2026</dt>
+      <dd>
+        <ul>
+          <li>Replaced the Tally form with one that’s part of this site and emails me through Cloudflare.</li>
+          <li>Started counting four steps toward a booking, without recording anything people type.</li>
+          <li>Added a way to turn off visit counting, and stopped loading analytics for browsers that ask not to be tracked.</li>
+          <li>Set a 12-month limit on inquiries that don’t turn into bookings.</li>
+          <li>Corrected the description of Umami, which does make a temporary ID from your IP address and browser details.</li>
+          <li>Added the legal reasons for using data, where it goes, and the full list of your rights.</li>
+          <li>Removed video thumbnails that loaded from YouTube.</li>
+        </ul>
+      </dd>
+      <dt>July 18, 2026</dt>
+      <dd>First version of this policy.</dd>
+    </dl>
+    <p>Every edit to this page is also public <a href="https://github.com/JetHayes/johnpcavanaugh.com/commits/main/privacy.html" target="_blank" rel="noopener">on GitHub</a>, so you can check the log against the real thing.</p>
+  
+</section>
+</main>
+<footer>
+  <span>© <span data-year>2026</span> John P. Cavanaugh, Cincinnati</span>
+  <a href="https://linkedin.com/in/privacy-evangelist" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://github.com/JetHayes" target="_blank" rel="noopener">GitHub</a>
+  <a href="privacy.html">Privacy</a>
+</footer>
 <script src="js/site.js"></script>
-
 </body>
 </html>
